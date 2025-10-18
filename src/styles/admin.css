@@ -1,0 +1,12 @@
+.admin-table {
+  width:100%;
+  border-collapse:collapse;
+}
+.admin-table th, .admin-table td {
+  border:1px solid #ccc;
+  padding:8px;
+}
+.admin-table th {
+  background: var(--primary-blue);
+  color:#fff;
+}
